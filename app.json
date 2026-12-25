@@ -1,0 +1,22 @@
+
+{
+  "expo": {
+    "name": "DukaanReel AI",
+    "slug": "dukaanreel-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.dukaanreel.ai"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow DukaanReel AI to access your videos and photos.",
+          "cameraPermission": "Allow DukaanReel AI to use your camera."
+        }
+      ]
+    ]
+  }
+}
